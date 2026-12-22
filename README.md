@@ -40,7 +40,7 @@ The evaluation corpus contains **1,700+ adversarial samples**, including Hugging
 
 The architecture processes untrusted user input through successive security layers before it reaches the guarded enterprise agent. Tool permissions and output checks provide additional protection around agent execution and response delivery.
 
-![IronPrompt defense-in-depth architecture](docs/images/defense-in-depth.svg)
+![IronPrompt defense-in-depth architecture](docs/images/defense-in-depth.svg?v=2)
 
 *Figure 1. IronPrompt defense-in-depth architecture.*
 
@@ -103,7 +103,7 @@ These figures are the reported results for the supplied benchmark run; reproduce
 
 The following diagram shows the repository organization and the role of its main modules.
 
-![IronPrompt project structure](docs/images/project-structure.svg)
+![IronPrompt project structure](docs/images/project-structure.svg?v=2)
 
 *Figure 2. IronPrompt project structure.*
 
